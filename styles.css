@@ -127,10 +127,6 @@ body{font-family:Inter,'DM Sans',Arial,sans-serif}.project{position:relative;pad
   background: var(--surface);
 }
 
-.skill-grid > div:last-child {
-  grid-column: 1 / -1;
-}
-
 .skill-grid h3 {
   margin: 0 0 12px;
   font-size: 16px;
@@ -237,10 +233,6 @@ body{font-family:Inter,'DM Sans',Arial,sans-serif}.project{position:relative;pad
 
   .skill-grid > div {
     padding: 20px;
-  }
-
-  .skill-grid > div:last-child {
-    grid-column: auto;
   }
 
   .detail-grid {

@@ -6,14 +6,15 @@ My personal portfolio showcasing my software engineering, artificial intelligenc
 
 ## About
 
-I'm a Computer Science student at the University of South Florida, interested in software engineering and AI/ML. This portfolio highlights my technical projects, skills, education, and experience as I pursue Summer 2027 internship opportunities.
+I'm a Computer Science student at the University of South Florida pursuing a Summer 2027 software engineering internship.
 
 ## Featured Projects
 
-- **LinkedIn Career Agent:** An AI-powered career assistant built with Python, Claude API, Apify, and Streamlit.
-- **Email Summarizer:** An automated email summarization service integrating Gmail API, Claude API, and scheduled workflows.
-- **NASA Turbofan RUL Prediction:** A predictive maintenance machine learning project using NASA C-MAPSS sensor data.
-- **SARAS Robotics:** A voice-controlled AI robotics project developed with the ACM Project Hub Team at USF.
+- **Pickup Sports Tampa** helps Tampa Bay players find pickup games, manage squads, and track match statistics.
+- **NASA Turbofan Remaining Useful Life Predictor** estimates engine life from NASA C-MAPSS sensor data.
+- **LinkedIn Career Agent** provides profile audits, career roadmaps, and internship eligibility checks.
+- **Email Summarizer** sends prioritized Gmail summaries using the Claude API and scheduled workflows.
+- **SARAS Robotics** is an ongoing voice-controlled robotics project with the ACM Project Hub Team at USF.
 
 ## Technologies
 

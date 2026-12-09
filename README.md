@@ -14,7 +14,7 @@ I'm a Computer Science student at the University of South Florida pursuing a Sum
 - **NASA Turbofan Remaining Useful Life Predictor** estimates engine life from NASA C-MAPSS sensor data.
 - **LinkedIn Career Agent** provides profile audits, career roadmaps, and internship eligibility checks.
 - **Email Summarizer** sends prioritized Gmail summaries using the Claude API and scheduled workflows.
-- **SARAS Robotics** is an ongoing voice-controlled robotics project with the ACM Project Hub Team at USF.
+- **Voice-Controlled Robot** is an ongoing voice-controlled robotics project with the ACM Project Hub Team at USF.
 
 ## Technologies
 

@@ -75,7 +75,8 @@ body{font-family:Inter,'DM Sans',Arial,sans-serif}.project{position:relative;pad
   padding: 12px;
 }
 
-.project-visual img {
+.project-visual img,
+.project-visual video {
   display: block;
   width: 100%;
   height: auto;
